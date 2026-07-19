@@ -19,4 +19,4 @@ This project is a simple Language Translator developed using Python, Google Cola
 Swathika R
 
 ## 🚀 Internship
-This project was completed as part of the **CodeAlpha Artificial Intelligence Internship**.
+This project was completed as part of the **Codec Technologies Artificial Intelligence Internship**.
